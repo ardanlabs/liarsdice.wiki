@@ -27,6 +27,14 @@ $ git clone https://github.com/ardanlabs/liarsdice
 $ cd blockchain
 ```
 
+## Install the dependences
+
+To install Ethereum (geth) and the Solidity compiler, run this make command.
+
+```
+$ make dev.setup
+```
+
 ## Running Tests
 
 Navigate to the root of the project and run the test suite. You need geth running first.
@@ -37,6 +45,12 @@ $ cd $HOME/code/blockchain
 // In a separate terminal window.
 $ make geth-up
 
-// In a separate terminal now run the tests.
+// Deploy the smart contract.
+$ make contract-deploy
+
+// Run the export command that is provided.
+$ export GAME_CONTRACT_ID=0x46D9cE545007E4E694016b3959D4dC11D96F3F2b
+
+// Now run the tests.
 $ make test
 ```
