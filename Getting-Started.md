@@ -5,8 +5,8 @@ The following items are required to build and run the services associated with t
 ### Golang
 The minimum supported version of Go is `1.18`. To upgrade your installation of Go, see the [documentation](https://golang.org/doc/install).
 
-### Geth and Solidity
-This project runs a version of Ethereum locally. It also uses the Solidity programming language for smart contract development. To install `geth` and `solidity` use Homebrew. The `makefile` has a command called `dev.setup` to help.
+### Ethereum and Solidity
+This project runs a version of Ethereum locally. It also uses the Solidity programming language for smart contract development. To install Ethereum and Solidity use Homebrew. The `makefile` has a command called `dev.setup` to help.
 
 ### Staticcheck
 This project uses `staticcheck` as the linter for code correctness and Go idioms. Running tests will require the use of `staticcheck`. Information on installing `staticcheck` can be found [here](https://staticcheck.io/docs).
