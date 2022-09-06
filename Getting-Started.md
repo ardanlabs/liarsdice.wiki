@@ -27,7 +27,7 @@ $ git clone https://github.com/ardanlabs/liarsdice
 $ cd blockchain
 ```
 
-## Install the dependences
+## Install the Dependences
 
 To install Ethereum (geth) and the Solidity compiler, run this make command.
 
