@@ -30,7 +30,7 @@ $ make game-up
 
 To play the game you can use the TUI, but first you need to make sure several accounts have money.
 
-Add money to two accounts  
+Add money to two accounts:    
 0x8e113078adf6888b7ba84967f299f29aece24c55  
 0x0070742ff6003c3e809e78d524f0fe5dcc5ba7f7
 
