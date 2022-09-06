@@ -49,7 +49,7 @@ $ make game-tui1
 In the second terminal window run this command
 
 ```
-$ game-tui2
+$ make game-tui2
 ```
 
 Now the game is working and being played.
